@@ -22,7 +22,11 @@ Code
 Evaluation
 Vector
 Matrix
+Data Type
+Data Class
 Data Frame
+Loop
+Conditional
 Version
 Branch
 Repository
