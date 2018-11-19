@@ -1,12 +1,12 @@
-| English Term             | 日本語           | Definition                           |
-| -------------------------|:---------------:| ------------------------------------:|
+| English Term             | 日本語           | Definition                           | 定義 | Abbreviation |
+| -------------------------|:---------------:| ------------------------------------:|----:|----:|
 | Install                  |                 | To set up a program for use          |
 | Text Editor              |                 | A program to edit plain text         |
 | Terminal                 | ターミナル　      | Prompt to enter commands             |
-| Command-Line Interface   | CLI             | Interacting with computers with text |
-| Graphical User Interface | GUI             | Point and click interactions         |
-| Read-Eval-Print-Loop     | REPL            | How computers work                   |
-| Integrated Development Environment | IDE   | Software to write code easier        |
+| Command-Line Interface   |             | Interacting with computers with text | | CLI 
+| Graphical User Interface |          | Point and click interactions         | | GUI    
+| Read-Eval-Print-Loop     |            | How computers work                   | | REPL 
+| Integrated Development Environment |   | Software to write code easier        | | IDE 
 |Program |||
 Task
 Automation
@@ -14,7 +14,7 @@ Memory
 Edit
 Quit
 File
-| File input and output  | File I/O ||
+| File input and output  |  || | File I/O
 Permissions
 Script
 Directory
