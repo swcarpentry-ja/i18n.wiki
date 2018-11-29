@@ -79,6 +79,8 @@ Factor
 Plot
 Graphics
 Visualisation
+Database
+Dataset
 Data Manipuation
 Data Munging
 Data Cleaning
