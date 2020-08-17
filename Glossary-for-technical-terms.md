@@ -1,6 +1,6 @@
 | English Term             | 日本語           | Definition                           | 定義 | Abbreviation |
 | -------------------------|:---------------:| ------------------------------------:|----:|----:|
-| Install                  |                 | To set up a program for use          |
+| Install                  |  インストール     | To set up a program for use          |
 | Text Editor              |                 | A program to edit plain text         |
 | Terminal                 | ターミナル　      | Prompt to enter commands             |
 | Command-Line Interface   |             | Interacting with computers with text | | CLI 
