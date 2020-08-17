@@ -1,3 +1,8 @@
+## Carpentries blog posts
+
+- [2019-11-05](https://carpentries.org/blog/2019/11/local-team-japan/) Introducing Software Carpentry to Japan
+- [2019-11-21](https://carpentries.org/blog/2019/11/translations-in-japanese/) System for Translation into Japanese
+
 ## Meeting notes
 
 - [2019-12-07](https://docs.google.com/document/d/16IA3ChdGcs-VaPMr30FlSRXq88AVWSjsnqEcMHc9fqQ/edit)
