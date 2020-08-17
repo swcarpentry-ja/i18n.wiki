@@ -5,6 +5,9 @@
 
 ## Meeting notes
 
+- [2018-11-10](https://docs.google.com/document/d/1a25dAWiWfNo5-ffe_VGFBdpx-n_O5D2HMYogpaGs1xE/edit)
+- [2018-12-01](https://docs.google.com/document/d/1iAmVtqdprjIgo8YercQg9wYwkNdkK4lyp24sL-pt5sA/edit)
+- [2019-07-21](https://docs.google.com/document/d/1WAnWp2s4tIXqo6a8EOABfWizoiPiRe6FI2PTTfNqtZs/edit#)
 - [2019-12-07](https://docs.google.com/document/d/16IA3ChdGcs-VaPMr30FlSRXq88AVWSjsnqEcMHc9fqQ/edit)
 - [2019-12-24](https://hackmd.io/yX10jYXzSb-XVlgdApnOkQ?view)
 - [2020-05-10](https://docs.google.com/document/d/1dZR0DHtQ5udNU3gdEvnHv_18j5XuCoVpnDEpdjRDkt0/edit#heading=h.oq2lm1b7nze7)
