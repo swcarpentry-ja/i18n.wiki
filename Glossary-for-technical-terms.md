@@ -1,22 +1,23 @@
 | English Term             | 日本語           | Definition                           | 定義 | Abbreviation |
 | -------------------------|:---------------:| ------------------------------------:|----:|----:|
 | Install                  |  インストール     | To set up a program for use          |
-| Text Editor              |                 | A program to edit plain text         |
-| Terminal                 | ターミナル　      | Prompt to enter commands             |
+| Text Editor              |  テキストエディタ | A program to edit plain text         |
+| Terminal                 | 　ターミナル　     | Prompt to enter commands             |
 | Command-Line Interface   |             | Interacting with computers with text | | CLI 
 | Graphical User Interface |          | Point and click interactions         | | GUI    
 | Read-Eval-Print-Loop     |            | How computers work                   | | REPL 
 | Integrated Development Environment |   | Software to write code easier        | | IDE 
-|Program |||
+|Program | プログラム ||
 Task
 Automation
 Memory
-Edit
+Edit |エディト||
 Quit
 File
 | File input and output  |  || | File I/O
 Permissions
-Script
+Script |スクリプト||
+Console | コンソール |||
 Directory
 Working Directory
 Root Directory
@@ -63,7 +64,7 @@ Read
 Write
 Variable
 Object
-Environment
+Environment |環境|||
 Expression
 Evaluation
 Project
@@ -114,6 +115,6 @@ History
 Conflict
 Open Source
 License
-History
+History |履歴||
 Tracking
 Citation
