@@ -23,7 +23,7 @@ Working Directory
 Root Directory
 Parent Directory
 Command
-Option/Flag
+|Option/Flag|オプション/フラグ||
 Argument
 Help System
 Manual
