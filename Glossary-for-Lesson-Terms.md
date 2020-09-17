@@ -1,0 +1,6 @@
+| English Term             | 日本語           | Definition                           | 定義 | Abbreviation |
+| -------------------------|:---------------:| ------------------------------------:|----:|----:|
+| Prerequisites            |  予備知識     | what you should already know            |
+
+See also terms for Japanese locale in the [theme repository](https://github.com/swcarpentry-ja/carp-theme/)
+in the [assets/i18n/ja.md](https://github.com/swcarpentry-ja/carp-theme/blob/master/assets/i18n/ja.md) file.
