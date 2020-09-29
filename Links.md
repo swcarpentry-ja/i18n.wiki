@@ -12,7 +12,7 @@
 - [2019-12-07](https://docs.google.com/document/d/16IA3ChdGcs-VaPMr30FlSRXq88AVWSjsnqEcMHc9fqQ/edit)
 - [2019-12-24](https://hackmd.io/yX10jYXzSb-XVlgdApnOkQ?view)
 - [2020-05-10](https://docs.google.com/document/d/1dZR0DHtQ5udNU3gdEvnHv_18j5XuCoVpnDEpdjRDkt0/edit#heading=h.oq2lm1b7nze7)
-- [2020-07-29](https://docs.google.com/document/d/1guIoZ4a-Nrr-oaBTsbPcZsx6bN_n8jrHGVqGya9OVYA/edit#heading=h.lx3pjqndsni4)
+- [2020-07-29 and beyond](https://docs.google.com/document/d/1guIoZ4a-Nrr-oaBTsbPcZsx6bN_n8jrHGVqGya9OVYA/edit#heading=h.lx3pjqndsni4)
 
 ## Slack signup
 - [English](https://carpentries-jp-en.herokuapp.com/)
