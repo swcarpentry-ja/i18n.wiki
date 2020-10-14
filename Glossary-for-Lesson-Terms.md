@@ -1,5 +1,6 @@
 | English Term             | 日本語           | Definition                           | 定義 | Abbreviation |
 | -------------------------|:---------------:| ------------------------------------:|----:|----:|
+| Instructional Materials  |  教材        | what the lesson teaches | 
 | Prerequisites            |  予備知識     | what you should already know            |
 
 See also terms for Japanese locale in the [theme repository](https://github.com/swcarpentry-ja/carp-theme/)
