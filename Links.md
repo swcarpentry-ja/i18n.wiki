@@ -20,4 +20,5 @@
 
 ## Current translations
 - [R-gapminder](https://swcarpentry-ja.github.io/r-novice-gapminder/ja/index/index.html)
-- [git](https://swcarpentry-ja.github.io/git-novice/ja/index/)
+- [git-novice](https://swcarpentry-ja.github.io/git-novice/ja/index/)
+- [shell-novice](https://swcarpentry-ja.github.io/shell-novice/ja/index/)
