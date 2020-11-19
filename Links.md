@@ -3,6 +3,20 @@
 - [2019-11-05](https://carpentries.org/blog/2019/11/local-team-japan/) Introducing Software Carpentry to Japan
 - [2019-11-21](https://carpentries.org/blog/2019/11/translations-in-japanese/) System for Translation into Japanese
 
+## Presentations
+
+- 2020-11-17: SWC intro at [Iwasaki Lab](http://iwasakilab.bs.s.u-tokyo.ac.jp/) (online) by [@joelnitta](https://github.com/joelnitta)
+  - [slides](joelnitta.github.io/swc-trans-2020-11-17/)
+  - [notes](https://hackmd.io/TyLqI5dQTmqnnrH94mKn2A?view)
+- 2020-11-07: SWC intro at [KOF2020](https://www.k-of.jp/2020/) (online) by [@kozo2](https://github.com/kozo2)
+  - [announcement](https://k-of.jp/backend/session/1380)
+  - [slides](https://docs.google.com/presentation/d/1Or3HULEmJZT1P8AFSOl4C9JMfts-4T5FaMb0T9pVNZ8/edit#slide=id.p)
+  - youtube video (TBA)
+- 2019-12-16: SWC intro at [workflow meetup](https://github.com/workflow-meetup-jp/workflow-meetup) by [@joelnitta](https://github.com/joelnitta)
+  - [slides](https://joelnitta.github.io/swc-trans-2019-12-16/#1)
+- 2018-10-20: SWC intro at TokyoR by [@TomKellyGenetics](https://github.com/TomKellyGenetics)
+  - [slides](https://www.slideshare.net/Fridayitis/presentation-oct2018tokyo-r)
+
 ## Meeting notes
 
 - [2018-11-10](https://docs.google.com/document/d/1a25dAWiWfNo5-ffe_VGFBdpx-n_O5D2HMYogpaGs1xE/edit)
