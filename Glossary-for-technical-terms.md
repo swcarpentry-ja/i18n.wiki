@@ -52,7 +52,7 @@ Tabulate
 Sample
 Analysis
 Programming
-Function
+Function | 関数 | Code block defining tasks for later use | 連続した操作を一つに纏めようにコードブロックとして後から使うときのために保存しておきます。 |
 Package
 Code
 Data
