@@ -17,12 +17,14 @@
   - [slides](https://www.slideshare.net/Fridayitis/presentation-oct2018tokyo-r)
 - 2019-12-16: SWC intro at [workflow meetup](https://github.com/workflow-meetup-jp/workflow-meetup) by [@joelnitta](https://github.com/joelnitta)
   - [slides](https://joelnitta.github.io/swc-trans-2019-12-16/#1)
+  - [source code](https://github.com/joelnitta/swc-trans-2019-12-16)
 - 2020-11-07: SWC intro at [KOF2020](https://www.k-of.jp/2020/) (online) by [@kozo2](https://github.com/kozo2)
   - [announcement](https://k-of.jp/backend/session/1380)
   - [slides](https://docs.google.com/presentation/d/1Or3HULEmJZT1P8AFSOl4C9JMfts-4T5FaMb0T9pVNZ8/edit#slide=id.p)
   - youtube video (TBA)
 - 2020-11-17: SWC intro at [Iwasaki Lab](http://iwasakilab.bs.s.u-tokyo.ac.jp/) (online) by [@joelnitta](https://github.com/joelnitta)
   - [slides](joelnitta.github.io/swc-trans-2020-11-17/)
+  - [source code](https://github.com/joelnitta/swc-trans-2020-11-17/)
   - [notes](https://hackmd.io/TyLqI5dQTmqnnrH94mKn2A?view)
 
 ## Meeting notes
