@@ -23,7 +23,7 @@
   - [slides](https://docs.google.com/presentation/d/1Or3HULEmJZT1P8AFSOl4C9JMfts-4T5FaMb0T9pVNZ8/edit#slide=id.p)
   - youtube video (TBA)
 - 2020-11-17: SWC intro at [Iwasaki Lab](http://iwasakilab.bs.s.u-tokyo.ac.jp/) (online) by [@joelnitta](https://github.com/joelnitta)
-  - [slides](joelnitta.github.io/swc-trans-2020-11-17/)
+  - [slides](https://joelnitta.github.io/swc-trans-2020-11-17/#1)
   - [source code](https://github.com/joelnitta/swc-trans-2020-11-17/)
   - [notes](https://hackmd.io/TyLqI5dQTmqnnrH94mKn2A?view)
 
