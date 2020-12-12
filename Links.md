@@ -21,7 +21,10 @@
 - 2020-11-07: SWC intro at [KOF2020](https://www.k-of.jp/2020/) (online) by [@kozo2](https://github.com/kozo2)
   - [announcement](https://k-of.jp/backend/session/1380)
   - [slides](https://docs.google.com/presentation/d/1Or3HULEmJZT1P8AFSOl4C9JMfts-4T5FaMb0T9pVNZ8/edit#slide=id.p)
-  - youtube video (TBA)
+  - youtube video
+
+[![ソフトウェア・カーペントリーで研究計算用のスキルを広めよう](https://yt-embed.herokuapp.com/embed?v=8nRD6DkgkDw)](https://www.youtube.com/watch?v=8nRD6DkgkDw "ソフトウェア・カーペントリーで研究計算用のスキルを広めよう")
+
 - 2020-11-17: SWC intro at [Iwasaki Lab](http://iwasakilab.bs.s.u-tokyo.ac.jp/) (online) by [@joelnitta](https://github.com/joelnitta)
   - [slides](https://joelnitta.github.io/swc-trans-2020-11-17/#1)
   - [source code](https://github.com/joelnitta/swc-trans-2020-11-17/)
