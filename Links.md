@@ -34,6 +34,9 @@
   - [source code](https://github.com/joelnitta/swc-trans-2020-11-17/)
   - [notes](https://hackmd.io/TyLqI5dQTmqnnrH94mKn2A?view)
 
+- 2021-03-27: The Carpentries intro at [fukuoka.R #17](https://fukuoka-r.connpass.com/event/206105/) (online) by [@masamiy](https://github.com/masamiy)
+  - [slides](https://www.slideshare.net/MasamiYamaguchi/what-is-the-carpentries)
+
 ## Meeting notes
 
 - [2018-11-10](https://docs.google.com/document/d/1a25dAWiWfNo5-ffe_VGFBdpx-n_O5D2HMYogpaGs1xE/edit)
