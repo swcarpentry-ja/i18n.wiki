@@ -99,7 +99,7 @@ Pair Programming
 Debugging
 Version
 Branch
-|Repository|リポジトリ||
+|Repository|リポジトリ|| |repo|
 Local
 Remote
 Commit
