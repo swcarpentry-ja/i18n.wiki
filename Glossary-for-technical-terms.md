@@ -62,9 +62,9 @@ Load
 Save
 Read
 Write
-Variable
+Variable | 変数 | A name in a program that has some data associated with it. A variable’s value can be changed after definition.
 Object
-Environment |環境|||
+Environment |環境|プログラム内にデータが結合するの名前です。変数の値は定義したの後で代再入出来ます。| var|
 Expression
 Evaluation
 Project
