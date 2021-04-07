@@ -53,8 +53,7 @@ Sample
 Analysis
 Programming
 Function | 関数 | Code block defining tasks for later use | 連続した操作を一つに纏めようにコードブロックとして後から使うときのために保存しておきます。 |
-Package　| パッケージ | A collection of code, data, and documentation that can be distributed and re-used. | 持つ関数のまとまりとデーターと文書化が分散して、再使えるように環境に加えること出来のこと。それに、何かの言語の場合は「[ライブラリー](#library)」と「[モジュール](#module)」と読んでいのこと。
- | pkg
+Package　| パッケージ | A collection of code, data, and documentation that can be distributed and re-used. | 持つ関数のまとまりとデーターと文書化が分散して、再使えるように環境に加えること出来のこと。それに、何かの言語の場合は「[ライブラリー](#library)」と「[モジュール](#module)」と読んでいのこと。|  pkg | 
 Code
 Data
 Import
@@ -65,7 +64,7 @@ Read
 Write
 Variable | 変数 | A name in a program that has some data associated with it. A variable’s value can be changed after definition. |プログラム内にデータが結合するの名前です。変数の値は定義したの後で代再入出来ます。| var|
 Object
-Environment |環境| |env |
+Environment |環境| | | env |
 Expression
 Evaluation
 Project
@@ -116,6 +115,6 @@ History
 Conflict
 Open Source
 License
-History |履歴|| hist |
+History |履歴|| | hist |
 Tracking
 Citation
