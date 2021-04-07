@@ -52,7 +52,7 @@ Tabulate
 Sample
 Analysis
 Programming
-Function | 関数 | Code block defining tasks for later use | 連続した操作を一つに纏めようにコードブロックとして後から使うときのために保存しておきます。 |
+Function | 関数 | Code block defining tasks for later use | 連続した操作を一つに纏めようにコードブロックとして後から使うときのために保存しておきます。 | func |
 Package　| パッケージ | A collection of code, data, and documentation that can be distributed and re-used. | 持つ関数のまとまりとデーターと文書化が分散して、再使えるように環境に加えること出来のこと。それに、何かの言語の場合は「[ライブラリー](#library)」と「[モジュール](#module)」と読んでいのこと。|  pkg | 
 Code
 Data
